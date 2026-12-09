@@ -29,6 +29,8 @@ dependencies = [
 
 [project.scripts]
 rag-llm = "rag_llm:main"
+[tool.vercel]
+entrypoint = "index:app"
 
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14.0"]
