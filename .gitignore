@@ -1,0 +1,29 @@
+﻿# Python virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Vector database
+qdrant_storage/
+
+# OS files
+.DS_Store
+Thumbs.db

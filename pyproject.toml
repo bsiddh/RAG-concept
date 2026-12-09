@@ -1,0 +1,34 @@
+[project]
+name = "rag-llm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "bsiddh", email = "bsiddh667@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "docx2txt>=0.9",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-openai>=1.8.5",
+    "langchain-openrouter>=0.3.0",
+    "langchain-qdrant>=1.1.0",
+    "langchain-text-splitters>=1.2.0",
+    "openai>=3.57.0",
+    "pymupdf>=2.2",
+    "pypdf>=7.1.1",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.20.0",
+    "scikit-learn>=1.9.1",
+    "unstructured[pdf]>=0.18.32",
+]
+
+[project.scripts]
+rag-llm = "rag_llm:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
